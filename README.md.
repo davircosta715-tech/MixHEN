@@ -1,0 +1,24 @@
+# MixHEN
+
+Homebrew Enabler Project for PlayStation 4.
+
+## Version
+1.0
+
+## Target firmware
+PS4 14.04
+
+## Planned features
+- Homebrew management
+- FTP management
+- Plugin management
+- Cheat management
+- Fan control
+- Custom interface
+
+## Development status
+Early development.
+
+## Credits
+GoldHEN is an independent project
+and is used as a technical reference.
